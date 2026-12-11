@@ -26,4 +26,12 @@ function validateCreateOrder(payload) {
             } 
         });
     }
+
+    //Displays Value
+    return {
+        isValid: error.length === 0,
+        errors, 
+    };
 }
+
+module.exports = {validateCreateOrder};
