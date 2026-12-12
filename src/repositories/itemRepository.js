@@ -1,3 +1,4 @@
+//Reze Bryle Ybanez
 const supabase = require("../config/supabaseClient"); //importing config/ module
 
 //Getting All Items
