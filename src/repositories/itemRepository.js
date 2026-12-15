@@ -37,5 +37,5 @@ async function getItemById(itemId) {
 
 module.exports = {
     getAllItems,
-    getItemsById,
+    getItemById,
 };

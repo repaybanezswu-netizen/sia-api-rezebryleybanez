@@ -30,9 +30,9 @@ function validateCreateOrder(payload) {
 
     //Displays Value
     return {
-        isValid: error.length === 0,
+        isValid: errors.length === 0,
         errors, 
     };
 }
 
-module.exports = validateCreateOrder;
+module.export = validateCreateOrder;
