@@ -17,7 +17,7 @@ async function getAllItems() {
 }
 
 async function getItemById(itemId) {
-    const { data, error} = await supabase
+    const {data, error} = await supabase
     .from("items")
     .select("*")
     .eq("id", itemId)
