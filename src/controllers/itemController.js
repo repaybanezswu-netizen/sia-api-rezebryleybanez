@@ -47,3 +47,8 @@ async function getItemById(req, res) {
         });
     }
 }
+
+module.exports = {
+    getAllItems,
+    getItemById,
+}
