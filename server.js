@@ -8,9 +8,11 @@ const express = require("express");
 const cors = require("cors");
 const app = express();
 const PORT = process.env.PORT || 3000; //extracts values from .env, if fails assigns default value (3000)
+const itemRoute = require("./src/routes/itemRoutes");
 
 app.use(cors()); //Access Cors Security
 app.use(express.json()); //JSON Format usability
+
 
 //Status Display and Status Code Response
 app.get('/api/health', (req, res) => {
@@ -20,6 +22,9 @@ app.get('/api/health', (req, res) => {
         timestamp: new Date().toISOString(),
     });
 });
+
+//Access & Use itemRoutes
+app.use("/api/items", itemRoute);
 
 //Root Display upon running
 app.listen(PORT, () =>
