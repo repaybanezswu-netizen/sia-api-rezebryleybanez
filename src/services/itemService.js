@@ -1,5 +1,5 @@
 //Import itemRepositories from repositories/
-const itemRepository = require("../repositories/itemRepositories");
+const itemRepository = require("../repositories/itemRepository");
 
 //getAllItem  Service Logic
 async function getAllItem() {
