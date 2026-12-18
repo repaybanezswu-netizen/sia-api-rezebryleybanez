@@ -26,7 +26,7 @@ async function getAllItems(req, res) {
 //Request Reponse Handling for getItemById
 async function getItemById(req, res) {
     try {
-        const { id } = req.params;
+        const { id } = req.params; 
 
         //stores getItemById value in item
         const item =await itemService.getItemById(id);
